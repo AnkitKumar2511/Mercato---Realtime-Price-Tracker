@@ -1,8 +1,16 @@
-# Mercato — Smart Product Price Tracker
+<div align="center">
+  <h1>Mercato</h1>
 
-**Mercato** is a premium, self-hosted price tracking dashboard that monitors product pages across major e-commerce platforms (Amazon, Zara, Walmart, etc.) in real time. It uses AI-powered extraction to scrape prices, logs historical data, visualizes trends, and dispatches automated email notifications when prices drop below your custom target thresholds.
+  **Mercato** is a premium, self-hosted price tracking dashboard that monitors product pages across major e-commerce platforms (Amazon, Zara, Walmart, etc.) in real time. It uses AI-powered extraction to scrape prices, logs historical data, visualizes trends, and dispatches automated email notifications when prices drop below your custom target thresholds.
 
-Built with **Next.js 16 (App Router)**, **Firecrawl (AI Extraction)**, **Supabase (PostgreSQL & Auth)**, and **Resend (Email Alerts)**.
+  [![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+  [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+  [![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
+  [![Resend](https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white)](https://resend.com/)
+  [![Firecrawl](https://img.shields.io/badge/Firecrawl-F6B156?style=for-the-badge&logo=firecrawl&logoColor=white)](https://firecrawl.dev/)
+  [![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=for-the-badge&logo=recharts&logoColor=white)](https://recharts.org/)
+
+</div>
 
 ---
 
@@ -15,20 +23,6 @@ Built with **Next.js 16 (App Router)**, **Firecrawl (AI Extraction)**, **Supabas
 - 🧪 **Alert Pipeline Simulator** — One-click test button to verify your email flow is working without waiting for a real price drop.
 - 🔐 **Google OAuth** — User sessions managed securely via Supabase SSR Auth with Row Level Security (RLS).
 - 🔄 **Automated Daily Sweeps** — Supabase `pg_cron` triggers price checks every day at 9 AM UTC.
-
----
-
-## 🛠️ Tech Stack
-
-| Layer | Technology |
-|---|---|
-| Framework | Next.js 16 (App Router, RSC, Server Actions) |
-| Styling | Tailwind CSS v4, shadcn/ui |
-| Scraping | Firecrawl (LLM-powered extraction) |
-| Database | Supabase (PostgreSQL + RLS) |
-| Auth | Supabase SSR (Google OAuth) |
-| Email | Resend |
-| Charts | Recharts (AreaChart) |
 
 ---
 
